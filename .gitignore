@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Entornos virtuales
+venv/
+venv_*/
+.venv/
+
+# Datos experimentales y resultados
+Videos_quasi2d/
+resultados_tracking/
+
+# Videos
+*.avi
+*.mp4
+*.mov
+*.wmv
+*.mkv
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Editores
+.vscode/
+.idea/
