@@ -303,7 +303,7 @@ def calcular_msd(csv_paths: List[str],
     print("─" * 62)
     print(f"  Rango de Δt           : [{lag_time_s[0]:.4f} s, {lag_time_s[-1]:.3f} s]")
     print(f"  MSD mínimo            : {msd_um2[0]:.4e} μm²")
-    print(f"  MSD máximo            : {msd_um2[-1]:.4e} μm²")
+    print(f"  MSD máximo            : {np.max(msd_um2):.4e} μm²")
     if np.isfinite(alpha_fit):
         print(f"  Exponente α (ajuste)  : {alpha_fit:.4f}")
         regimen = ("subdifusión" if alpha_fit < 0.85
